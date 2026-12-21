@@ -1,0 +1,17 @@
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+.vs/
+.idea/
+.vscode/
+CMakeUserPresets.json
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.user
+*_MAP.md
+.pc-tmp-*
+.DS_Store
