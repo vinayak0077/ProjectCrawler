@@ -2,6 +2,8 @@
 
 ProjectCrawler turns a source directory into a compact Markdown map for code review, onboarding and AI-assisted development. It runs locally as a standalone C++20 command-line tool. It requires no Python installation, FileCrawler installation or API key.
 
+> **Status:** build from source (below). Also integrated into [FileCrawler](https://github.com/vinayak0077/FileCrawler), where it runs from the command bar with no separate install.
+
 ## Build and test
 
 Use CMake 3.20 or later and a C++20 compiler. On Windows, install Visual Studio 2022 with Desktop development with C++ and run these commands from the repository root in PowerShell.
